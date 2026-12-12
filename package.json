@@ -34,4 +34,7 @@
         "node-cache": "^5.1.2",
         "node-fetch": "^3.3.2"
     }
+    "overrides": {
+        "underscore": "^1.13.8"
+    }
 }
